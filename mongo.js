@@ -1,5 +1,5 @@
 const mongoose=require('mongoose');
-mongoose.connect('mongodb+srv://krupans22bsr_db_user:krupa185@demo1.qeph3jq.mongodb.net/db')
+mongoose.connect('mongodb+srv://jasmi_22bcr_db_user:jasmi.qeph3jq.mongodb.net/db')
 .then(()=>
     {
         console.log('MongoDB connected');
@@ -8,4 +8,5 @@ mongoose.connect('mongodb+srv://krupans22bsr_db_user:krupa185@demo1.qeph3jq.mong
     {
         console.log('MongoDB connection error:',err);
     });
+
 module.exports=mongoose;
